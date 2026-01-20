@@ -1,9 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Book Recommender</title>
+    <meta name="description"
+        content="Contact us for feedback, suggestions, or support regarding the Book Recommender System.">
+    <title>Contact Us | Book Recommender</title>
 
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -30,16 +33,16 @@
         }
 
         .contact-card {
-            background: rgba(255,255,255,0.12);
+            background: rgba(255, 255, 255, 0.12);
             backdrop-filter: blur(10px);
             border-radius: 16px;
-            border: 1px solid rgba(255,255,255,0.15);
+            border: 1px solid rgba(255, 255, 255, 0.15);
             padding: 30px;
         }
 
         .form-control {
-            background: rgba(255,255,255,0.15);
-            border: 1px solid rgba(255,255,255,0.25);
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.25);
             color: white;
         }
 
@@ -48,7 +51,7 @@
         }
 
         .form-control:focus {
-            background: rgba(255,255,255,0.2);
+            background: rgba(255, 255, 255, 0.2);
             color: white;
             box-shadow: none;
             border-color: #60a5fa;
@@ -69,62 +72,74 @@
 
 <body>
 
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-dark shadow">
-    <div class="container">
-        <a class="navbar-brand fw-bold" href="/">📚 Book Recommender</a>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/">📚 Book Recommender</a>
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-        <div class="collapse navbar-collapse" id="navMenu">
-            <ul class="navbar-nav ms-auto text-center">
-                <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="/recommend">Recommend</a></li>
-                <li class="nav-item"><a class="nav-link active" href="/contact">Contact</a></li>
-            </ul>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/recommend">Recommend</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/contact">Contact</a></li>
+                </ul>
+            </div>
         </div>
-    </div>
-</nav>
+    </nav>
 
-<!-- Content -->
-<div class="container py-5">
-    <div class="row justify-content-center">
-        <div class="col-12 col-md-10 col-lg-8">
+    <!-- Content -->
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-10 col-lg-8">
 
-            <h1 class="page-title">📩 Contact Us</h1>
+                <h1 class="page-title">📩 Contact Us</h1>
 
-            <div class="contact-card">
-                <p class="contact-info text-center mb-4">
-                    Have feedback, suggestions, or issues?  
-                    We'd love to hear from you 📚✨
-                </p>
+                <div class="contact-card">
+                    <p class="contact-info text-center mb-4">
+                        Have feedback, suggestions, or issues?
+                        We'd love to hear from you 📚✨
+                    </p>
 
-                <form>
-                    <div class="mb-3">
-                        <input type="text" class="form-control form-control-lg" placeholder="Your Name" required>
+                    <div class="text-center mb-4">
+                        <h5 style="color: #f8fafc; margin-bottom: 20px;">Get in Touch</h5>
+
+                        <div class="mb-3">
+                            <p class="contact-info">
+                                📧 Email: <a href="mailto:bookrecommender@example.com"
+                                    style="color: #60a5fa; text-decoration: none;">bookrecommender@example.com</a>
+                            </p>
+                        </div>
+
+                        <div class="mb-3">
+                            <p class="contact-info">
+                                🐙 GitHub: <a href="https://github.com/yourusername/book-recommender" target="_blank"
+                                    style="color: #60a5fa; text-decoration: none;">View Project</a>
+                            </p>
+                        </div>
+
+                        <div class="mb-3">
+                            <p class="contact-info">
+                                💼 LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank"
+                                    style="color: #60a5fa; text-decoration: none;">Connect with us</a>
+                            </p>
+                        </div>
                     </div>
 
-                    <div class="mb-3">
-                        <input type="email" class="form-control form-control-lg" placeholder="Your Email" required>
+                    <div class="text-center mt-4">
+                        <a href="/" class="btn btn-submit btn-lg">Back to Home</a>
                     </div>
 
-                    <div class="mb-3">
-                        <textarea rows="5" class="form-control" placeholder="Your Message" required></textarea>
-                    </div>
-
-                    <button type="submit" class="btn btn-submit btn-lg w-100">
-                        Send Message
-                    </button>
-                </form>
+                </div>
 
             </div>
-
         </div>
     </div>
-</div>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
